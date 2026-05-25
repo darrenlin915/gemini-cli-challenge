@@ -2,25 +2,25 @@
 images:
   repository: us-central1-docker.pkg.dev/ai-for-sre-demo/microservices-demo
 adService:
-  tag: "b610829"
+  tag: "4afe090"
 cartService:
-  tag: "748bb04"
+  tag: "4afe090"
 checkoutService:
-  tag: "748bb04"
+  tag: "4afe090"
 currencyService:
-  tag: "748bb04"
+  tag: "4afe090"
 emailService:
-  tag: "b610829"
+  tag: "4afe090"
 frontend:
-  tag: "caf505e"
+  tag: "d3dfd9c"
 loadGenerator:
-  tag: "b610829"
+  tag: "4afe090"
   replicas: 3
 paymentService:
-  tag: "748bb04"
+  tag: "4afe090"
 productCatalogService:
-  tag: "4dc6cab"
+  tag: "4afe090"
 recommendationService:
-  tag: "b610829"
+  tag: "4afe090"
 shippingService:
-  tag: "748bb04"
+  tag: "4afe090"
