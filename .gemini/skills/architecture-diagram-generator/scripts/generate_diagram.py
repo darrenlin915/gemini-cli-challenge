@@ -20,6 +20,7 @@ def generate_diagram(prompt, output_file):
         contents=(enhanced_prompt,),
         config=GenerateContentConfig(
             response_modalities=[Modality.TEXT, Modality.IMAGE],
+            image_size="4K" 
         ),
     )
     
